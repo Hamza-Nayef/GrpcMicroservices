@@ -1,0 +1,2 @@
+obj\Release\net5.0\Protos/Shoppingcart.cs \
+obj\Release\net5.0\Protos/ShoppingcartGrpc.cs: Protos/shoppingcart.proto

@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MyProjects\\run-aspnet-grpc-main\\run-aspnet-grpc-main\\section3\\GrpcMicroservices\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC54986A-1166-4B49-8ECA-1B2463AD28AE}|ShoppingCartGrpc\\ShoppingCartGrpc.csproj|c:\\myprojects\\run-aspnet-grpc-main\\run-aspnet-grpc-main\\section3\\grpcmicroservices\\shoppingcartgrpc\\shoppingcartgrpc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FC54986A-1166-4B49-8ECA-1B2463AD28AE}|ShoppingCartGrpc\\ShoppingCartGrpc.csproj|solutionrelative:shoppingcartgrpc\\shoppingcartgrpc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC54986A-1166-4B49-8ECA-1B2463AD28AE}|ShoppingCartGrpc\\ShoppingCartGrpc.csproj|c:\\myprojects\\run-aspnet-grpc-main\\run-aspnet-grpc-main\\section3\\grpcmicroservices\\shoppingcartgrpc\\services\\shoppingcartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC54986A-1166-4B49-8ECA-1B2463AD28AE}|ShoppingCartGrpc\\ShoppingCartGrpc.csproj|solutionrelative:shoppingcartgrpc\\services\\shoppingcartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC54986A-1166-4B49-8ECA-1B2463AD28AE}|ShoppingCartGrpc\\ShoppingCartGrpc.csproj|c:\\myprojects\\run-aspnet-grpc-main\\run-aspnet-grpc-main\\section3\\grpcmicroservices\\shoppingcartgrpc\\models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC54986A-1166-4B49-8ECA-1B2463AD28AE}|ShoppingCartGrpc\\ShoppingCartGrpc.csproj|solutionrelative:shoppingcartgrpc\\models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{889734C3-6CD0-41E0-8384-D7EF1B99798C}|DiscountGrpc\\DiscountGrpc.csproj|c:\\myprojects\\run-aspnet-grpc-main\\run-aspnet-grpc-main\\section3\\grpcmicroservices\\discountgrpc\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{889734C3-6CD0-41E0-8384-D7EF1B99798C}|DiscountGrpc\\DiscountGrpc.csproj|solutionrelative:discountgrpc\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{889734C3-6CD0-41E0-8384-D7EF1B99798C}|DiscountGrpc\\DiscountGrpc.csproj|c:\\myprojects\\run-aspnet-grpc-main\\run-aspnet-grpc-main\\section3\\grpcmicroservices\\discountgrpc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{889734C3-6CD0-41E0-8384-D7EF1B99798C}|DiscountGrpc\\DiscountGrpc.csproj|solutionrelative:discountgrpc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ShoppingCartGrpc",
+              "DocumentMoniker": "C:\\MyProjects\\run-aspnet-grpc-main\\run-aspnet-grpc-main\\section3\\GrpcMicroservices\\ShoppingCartGrpc\\ShoppingCartGrpc.csproj",
+              "RelativeDocumentMoniker": "ShoppingCartGrpc\\ShoppingCartGrpc.csproj",
+              "ToolTip": "C:\\MyProjects\\run-aspnet-grpc-main\\run-aspnet-grpc-main\\section3\\GrpcMicroservices\\ShoppingCartGrpc\\ShoppingCartGrpc.csproj",
+              "RelativeToolTip": "ShoppingCartGrpc\\ShoppingCartGrpc.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-12T07:49:55.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShoppingCartService.cs",
+              "DocumentMoniker": "C:\\MyProjects\\run-aspnet-grpc-main\\run-aspnet-grpc-main\\section3\\GrpcMicroservices\\ShoppingCartGrpc\\Services\\ShoppingCartService.cs",
+              "RelativeDocumentMoniker": "ShoppingCartGrpc\\Services\\ShoppingCartService.cs",
+              "ToolTip": "C:\\MyProjects\\run-aspnet-grpc-main\\run-aspnet-grpc-main\\section3\\GrpcMicroservices\\ShoppingCartGrpc\\Services\\ShoppingCartService.cs",
+              "RelativeToolTip": "ShoppingCartGrpc\\Services\\ShoppingCartService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAswD8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T07:49:45.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ShoppingCart.cs",
+              "DocumentMoniker": "C:\\MyProjects\\run-aspnet-grpc-main\\run-aspnet-grpc-main\\section3\\GrpcMicroservices\\ShoppingCartGrpc\\Models\\ShoppingCart.cs",
+              "RelativeDocumentMoniker": "ShoppingCartGrpc\\Models\\ShoppingCart.cs",
+              "ToolTip": "C:\\MyProjects\\run-aspnet-grpc-main\\run-aspnet-grpc-main\\section3\\GrpcMicroservices\\ShoppingCartGrpc\\Models\\ShoppingCart.cs",
+              "RelativeToolTip": "ShoppingCartGrpc\\Models\\ShoppingCart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T07:49:42.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\MyProjects\\run-aspnet-grpc-main\\run-aspnet-grpc-main\\section3\\GrpcMicroservices\\DiscountGrpc\\Startup.cs",
+              "RelativeDocumentMoniker": "DiscountGrpc\\Startup.cs",
+              "ToolTip": "C:\\MyProjects\\run-aspnet-grpc-main\\run-aspnet-grpc-main\\section3\\GrpcMicroservices\\DiscountGrpc\\Startup.cs",
+              "RelativeToolTip": "DiscountGrpc\\Startup.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAowC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T07:48:06.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\MyProjects\\run-aspnet-grpc-main\\run-aspnet-grpc-main\\section3\\GrpcMicroservices\\DiscountGrpc\\Program.cs",
+              "RelativeDocumentMoniker": "DiscountGrpc\\Program.cs",
+              "ToolTip": "C:\\MyProjects\\run-aspnet-grpc-main\\run-aspnet-grpc-main\\section3\\GrpcMicroservices\\DiscountGrpc\\Program.cs",
+              "RelativeToolTip": "DiscountGrpc\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T07:48:00.032Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+obj\Release\net5.0\Protos/Product.cs \
+obj\Release\net5.0\Protos/ProductGrpc.cs: C:/Users/haldebs/.nuget/packages/grpc.tools/2.33.1/build/native/include/google/protobuf/timestamp.proto\
+ C:/Users/haldebs/.nuget/packages/grpc.tools/2.33.1/build/native/include/google/protobuf/empty.proto\
+ Protos/product.proto
